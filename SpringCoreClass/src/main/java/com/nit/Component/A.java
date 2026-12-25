@@ -24,6 +24,7 @@ public class A {
 	public A()
 	{
 		System.out.println("A class object created!");
+		System.out.println("Okkkkk");
 	}
 	
 	public void display()
