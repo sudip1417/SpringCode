@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+   		<bean id="Engine" class="com.nit.Required3.Engine">
+   			<property name="engineType" value="M4"></property>
+   			<property name="horsePower" value="15000"></property>
+   		
+   		
+   		</bean>
+   		<bean id="car" class="com.nit.Required3.Car">
+   			<property name="carName" value="Defender"></property>
+   			<property name="carColor" value="Black"></property>
+   			<property name="engine" ref="Engine"></property>
+   		</bean>
+   		
+   		</beans>

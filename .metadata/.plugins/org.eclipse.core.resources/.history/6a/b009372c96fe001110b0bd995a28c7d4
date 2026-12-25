@@ -1,0 +1,13 @@
+package com.nit.propertie2;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class ProductApp {
+
+	public static void main(String[] args) {
+		ApplicationContext context = new ClassPathXmlApplicationContext("com/nit/propertie2/Application-Context.xml");
+		Product bean = context.getBean(Product.class);
+		System.out.println(bean);
+	}
+}

@@ -1,0 +1,5 @@
+package com.nit.xmlAutowire;
+
+public class Student {
+
+}

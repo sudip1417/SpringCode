@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       <bean id="address" class="com.nit.lombok.Address">
+       		<property name="city" value="Hyd"></property>
+       		<property name="state" value="Telangana"></property>
+       		<property name="pinCode" value="832101"></property>
+       		
+       
+       </bean>
+       <bean id="student" class="com.nit.lombok.Student">
+       		<property name="studentId" value="201"></property>
+       		<property name="studentName" value="Manas"></property>
+       		<property name="address" ref="address"></property>
+       </bean>
+</beans>

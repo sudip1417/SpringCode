@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+	<bean id = "address" class="com.nit.xmlAutowire.Address">
+		<property name="city" value="Jamshedpur"></property>
+		<property name="state" value="Jharkhand"></property>
+		<property name="pinCode" value="832101"></property>
+	
+	</bean>
+	<bean id="student" class="com.nit.xmlAutowire.Student">
+		<property name="studentId" value="101"></property>
+		<property name="studentName" value="Sameer"></property>
+		
+	</bean>
+	
+	
+	<context:annotation-config></context:annotation-config>
+	
+</beans>

@@ -1,0 +1,17 @@
+package com.nit.Component;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class A {
+
+	static {
+		System.out.println("A class static block execute");
+	}
+	
+	public A()
+	{
+		System.out.println("A class object created!");
+	}
+	
+}

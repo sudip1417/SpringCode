@@ -1,0 +1,23 @@
+package com.nit.properties;
+
+import lombok.Value;
+
+
+public class Employee {
+
+	@Value
+	private int id;
+	private String name;
+	private String department;
+	private double salary;
+	private String location;
+	
+	public void displayEmployeeDetails()
+	{
+		System.out.println("Employee Id : "+id);
+		System.out.println("Employee Name : "+name);
+		System.out.println("Department : "+department);
+		System.out.println("Salary: "+salary);
+		System.out.println("Location : "+location);
+	}
+}

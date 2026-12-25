@@ -1,0 +1,26 @@
+package com.nit.Required3;
+
+import org.springframework.beans.factory.annotation.Required;
+
+public class Engine {
+
+	private String engine;
+	private int horsePower;
+	
+	public String getEngine() {
+		return engine;
+	}
+	@Required
+	public void setEngine(String engine) {
+		this.engine = engine;
+	}
+	public int getHorsePower() {
+		return horsePower;
+	}
+	@Required
+	public void setHorsePower(int horsePower) {
+		this.horsePower = horsePower;
+	}
+	
+	
+}

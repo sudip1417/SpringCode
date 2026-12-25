@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="ps" class="com.nit.collectionLifeCycle2">
+		<property name="storeName" value="Jaydev Electronics"></property>
+		<constructor-arg>
+			<map>
+				<entry key="Laptop" value="45000.0"></entry>
+				<entry key="Mobile" value="30000.0"></entry>
+				<entry key="Keyboard" value="1500.0"></entry>
+			</map>
+		</constructor-arg>
+		<constructor-arg>
+			<array>
+				<value>Electronics</value>
+				<value>Accessories</value>
+				<value>Computers</value>
+			</array>
+		</constructor-arg>
+	</bean>
+</beans>

@@ -1,0 +1,25 @@
+package com.nit.propertie2;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Product {
+
+	@Value("${product.id}")
+	private int id;
+	
+	@Value("${product.name")
+	private String name;
+	
+	@Value("${product.brand")
+	private String brand;
+	
+	@Value("${product.price}")
+	private double price;
+	
+	@Value("${product.quantity}")
+	private int quantity;
+	
+	
+}

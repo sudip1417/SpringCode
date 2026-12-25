@@ -1,0 +1,21 @@
+package com.nit.Component2;
+
+import lombok.Setter;
+
+@Setter
+public class Product {
+
+	private int productId;
+	private String productname;
+	private double price;
+	private int quantity;
+	
+	public void displayProductDetails()
+	{
+		System.out.println("Product Id : "+productId);
+		System.out.println("Product Name : "+productname);
+		System.out.println("Price : "+price);
+		System.out.println("Quantity : "+quantity);
+	}
+	
+}

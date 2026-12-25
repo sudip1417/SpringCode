@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.nit.Employee&apos; to &apos;com.nit&apos;&#x0D;&#x0A;- Original project: &apos;EmployeeManagementSystem&apos;&#x0D;&#x0A;- Original element: &apos;EmployeeManagementSystem/src/main/java/com.nit.Employee&apos;&#x0D;&#x0A;- Renamed element: &apos;EmployeeManagementSystem/src/main/java/com.nit&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.nit.Employee&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nit.Employee" name="com.nit" qualified="false" references="true" stamp="1796357788825" textual="false" version="1.0"/>
+</session>

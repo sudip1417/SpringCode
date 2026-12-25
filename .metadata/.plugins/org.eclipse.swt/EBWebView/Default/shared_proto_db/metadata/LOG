@@ -1,0 +1,5 @@
+2026/12/24-10:05:29.401 4cd8 Recovering log #160
+2026/12/24-10:05:29.401 4cd8 Level-0 table #162: started
+2026/12/24-10:05:29.407 4cd8 Level-0 table #162: 124 bytes OK
+2026/12/24-10:05:29.424 4cd8 Delete type=0 #160
+2026/12/24-10:05:29.424 4cd8 Delete type=3 #158

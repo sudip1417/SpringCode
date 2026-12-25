@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd">
+
+   		<context:component-scan base-package="com.nit.AutowireAndQualifier"></context:component-scan>
+       <bean id="creditCard" class="com.nit.AutowireAndQualifier.CreditCardPayment">
+       
+       </bean>
+       <bean id="upipayment" class="com.nit.AutowireAndQualifier.UPIPayment">
+       </bean>
+       <bean id="pay" class="com.nit.AutowireAndQualifier.PaymentService"></bean>
+</beans>
